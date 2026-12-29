@@ -4,6 +4,7 @@
   <a href="https://github.com/dev-18-hackz"><img src="https://img.shields.io/badge/GitHub-dev--18--hackz-171321?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/enthu-tushar-mandal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-6D5DFB?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:tushar18mandal004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://tushar-mandal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </div>
 
 <div align="center">

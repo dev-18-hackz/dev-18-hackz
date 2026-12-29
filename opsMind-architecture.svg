@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="p" x2="0" y2="1"><stop stop-color="#282044"/><stop offset="1" stop-color="#141426"/></linearGradient><linearGradient id="l"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#67e8f9"/></linearGradient><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#a78bfa"/></marker></defs>
+<rect width="1200" height="360" rx="18" fill="#0c0b16"/><text x="35" y="42" fill="#c4b5fd" font-family="Arial" font-size="17" letter-spacing="3">OPSMIND AI / SYSTEM FLOW</text>
+<g font-family="Arial" font-size="16" text-anchor="middle" fill="#f5f3ff">
+<g><rect x="25" y="95" width="155" height="80" rx="11" fill="url(#p)" stroke="#8b5cf6"/><text x="102" y="128">Policy</text><text x="102" y="151">documents</text></g>
+<g><rect x="215" y="95" width="165" height="80" rx="11" fill="url(#p)" stroke="#8b5cf6"/><text x="297" y="128">Classify +</text><text x="297" y="151">hash sources</text></g>
+<g><rect x="415" y="95" width="155" height="80" rx="11" fill="url(#p)" stroke="#8b5cf6"/><text x="492" y="128">MiniLM</text><text x="492" y="151">embeddings</text></g>
+<g><rect x="605" y="95" width="165" height="80" rx="11" fill="url(#p)" stroke="#8b5cf6"/><text x="687" y="128">ChromaDB</text><text x="687" y="151">index</text></g>
+<g><rect x="805" y="95" width="155" height="80" rx="11" fill="url(#p)" stroke="#a78bfa"/><text x="882" y="128">Semantic</text><text x="882" y="151">retrieval</text></g>
+<g><rect x="995" y="95" width="175" height="80" rx="11" fill="url(#p)" stroke="#67e8f9"/><text x="1082" y="128">Layer 1</text><text x="1082" y="151">source check</text></g></g>
+<path d="M180 135H210M380 135H410M570 135H600M770 135H800M960 135H990" stroke="url(#l)" stroke-width="2.5" marker-end="url(#a)"/>
+<g font-family="Arial" text-anchor="middle" fill="#f5f3ff"><rect x="750" y="235" width="270" height="82" rx="11" fill="url(#p)" stroke="#a78bfa"/><text x="885" y="267" font-size="17">Generation + Layer 2</text><text x="885" y="291" font-size="14" fill="#c4b5fd">Hosted-model egress guard</text><rect x="400" y="235" width="270" height="82" rx="11" fill="url(#p)" stroke="#67e8f9"/><text x="535" y="267" font-size="17">Sentence-level citations</text><text x="535" y="291" font-size="14" fill="#a5f3fc">Grounded answer / refusal</text></g>
+<path d="M1082 175V205H885V230M750 276H675" fill="none" stroke="url(#l)" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="35" y="344" fill="#9892ad" font-family="Arial" font-size="13">Conceptual view; see repository for exact execution and guard boundaries.</text>
+</svg>
